@@ -1,0 +1,156 @@
+{
+  "elders": [
+    {
+      "id": "E001",
+      "name": "王奶奶",
+      "phone": "13800000001",
+      "age": 78,
+      "addr": "某街道1号",
+      "type": "自理"
+    },
+    {
+      "id": "E002",
+      "name": "李爷爷",
+      "phone": "13800000002",
+      "age": 82,
+      "addr": "某街道2号",
+      "type": "半自理"
+    }
+  ],
+  "services": [
+    {
+      "id": "S001",
+      "name": "上门助浴",
+      "type": "助浴",
+      "duration": 60
+    },
+    {
+      "id": "S002",
+      "name": "上门送餐",
+      "type": "送餐",
+      "duration": 30
+    },
+    {
+      "id": "S003",
+      "name": "陪医就诊",
+      "type": "陪医",
+      "duration": 120
+    },
+    {
+      "id": "S004",
+      "name": "家政清洁",
+      "type": "家政",
+      "duration": 90
+    },
+    {
+      "id": "S005",
+      "name": "心理疏导",
+      "type": "心理慰藉",
+      "duration": 45
+    }
+  ],
+  "schedules": [
+    {
+      "id": "SCH20240320E001S001",
+      "elder_id": "E001",
+      "service_id": "S001",
+      "date": "2024-03-20",
+      "worker": "李阿姨",
+      "status": "已完成",
+      "feedback": "好",
+      "completed_at": "2026-06-21 13:17:03"
+    },
+    {
+      "id": "SCH20240320E001S002",
+      "elder_id": "E001",
+      "service_id": "S002",
+      "date": "2024-03-20",
+      "worker": "李阿姨",
+      "status": "已完成",
+      "feedback": "一般",
+      "completed_at": "2026-06-21 13:17:03"
+    },
+    {
+      "id": "SCH20240320E002S001",
+      "elder_id": "E002",
+      "service_id": "S001",
+      "date": "2024-03-20",
+      "worker": "张阿姨",
+      "status": "已完成",
+      "feedback": "好",
+      "completed_at": "2026-06-21 13:17:03"
+    },
+    {
+      "id": "SCH20240321E001S003",
+      "elder_id": "E001",
+      "service_id": "S003",
+      "date": "2024-03-21",
+      "worker": "王阿姨",
+      "status": "已完成",
+      "feedback": "差",
+      "completed_at": "2026-06-21 13:17:03"
+    },
+    {
+      "id": "SCH20240322E001S004",
+      "elder_id": "E001",
+      "service_id": "S004",
+      "date": "2024-03-22",
+      "worker": "李阿姨",
+      "status": "待完成"
+    },
+    {
+      "id": "SCH20240325E001S005",
+      "elder_id": "E001",
+      "service_id": "S005",
+      "date": "2024-03-25",
+      "worker": "赵阿姨",
+      "status": "待完成"
+    },
+    {
+      "id": "SCH20260605E001S001",
+      "elder_id": "E001",
+      "service_id": "S001",
+      "date": "2026-06-05",
+      "worker": "李阿姨",
+      "status": "已完成",
+      "feedback": "好",
+      "completed_at": "2026-06-21 13:17:18"
+    },
+    {
+      "id": "SCH20260610E001S002",
+      "elder_id": "E001",
+      "service_id": "S002",
+      "date": "2026-06-10",
+      "worker": "李阿姨",
+      "status": "已完成",
+      "feedback": "好",
+      "completed_at": "2026-06-21 13:17:18"
+    },
+    {
+      "id": "SCH20260615E001S003",
+      "elder_id": "E001",
+      "service_id": "S003",
+      "date": "2026-06-15",
+      "worker": "王阿姨",
+      "status": "已完成",
+      "feedback": "一般",
+      "completed_at": "2026-06-21 13:17:18"
+    },
+    {
+      "id": "SCH20260618E001S004",
+      "elder_id": "E001",
+      "service_id": "S004",
+      "date": "2026-06-18",
+      "worker": "李阿姨",
+      "status": "待完成"
+    },
+    {
+      "id": "SCH20260620E001S005",
+      "elder_id": "E001",
+      "service_id": "S005",
+      "date": "2026-06-20",
+      "worker": "赵阿姨",
+      "status": "待完成"
+    }
+  ]
+}
